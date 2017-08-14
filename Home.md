@@ -4,7 +4,27 @@ Welcome to the Hardware-For-Retro-Computers wiki!
 
 ## Atari 8bits (400, 800, XL...)
 
+### Floppy drive replacement
+
+### Communication
+
 ## ST (520, 1040, MegaST, STE, MegaSTE)
+
+### Floppy drive replacement
+
+### Hard drive replacement
+
+### Communication
+
+## Falcon
+
+### Floppy drive replacement
+
+### Hard drive replacement
+
+### Communication
+
+### CPU enhancement
 
 # Commodore
 
@@ -12,7 +32,7 @@ Welcome to the Hardware-For-Retro-Computers wiki!
 
 ## Commodore 64 and 128
 
-### Floppy drives replacement
+### Floppy drive replacement
 
 * SD2IEC
 
@@ -23,12 +43,52 @@ Welcome to the Hardware-For-Retro-Computers wiki!
     * link: https://www.cbmstuff.com/proddetail.php?prod=WiModemOLED
     * state: available 
 
+## Amiga
+
+### Floppy drive replacement
+
+### Hard drive replacement
+
+### Communication
+
+### Graphic enhancement
+
+### CPU enhancement
+
 # Sinclair
 
 ## ZX 81
 
+### Floppy drive replacement
+
+### Communication
+
 ## Spectrum
+
+### Floppy drive replacement
+
+### Communication
 
 # Oric
 
 ## Oric 1 and Atmos
+
+### Floppy drive replacement
+
+### Communication
+
+# BBC
+
+# Amstrad
+
+# Thomson
+
+# Mattel
+
+## Acquarius
+
+## Intelivision
+
+# Coleco
+
+## Colecovision
