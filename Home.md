@@ -6,6 +6,18 @@ DISCLAIMER: most of the time, product description comes from the owner website. 
 
 ## Atari 2600
 
+### Flashable cartridge
+
+1. Harmony cartridge
+    * description:
+    * link:
+    * state: 
+
+2. Harmony Encore cartridge
+    * description:
+    * link:
+    * state: 
+
 ## Atari 5200
 
 ### Flashable cartridge
