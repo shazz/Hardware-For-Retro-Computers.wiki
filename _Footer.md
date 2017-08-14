@@ -1,0 +1,1 @@
+DISCLAIMER: most of the time, product description comes from the owner website. So check by yourself that this product fits your needs.
